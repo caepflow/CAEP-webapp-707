@@ -1,0 +1,11 @@
+id: ac424843-0a62-4ac6-9907-9bd43020ebc3
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    a50cb906-4625-4934-9d37-d5648b78286c:
+      x: 87.5
+      'y': 495
+name: add-edit-product
+description: Description for new-state

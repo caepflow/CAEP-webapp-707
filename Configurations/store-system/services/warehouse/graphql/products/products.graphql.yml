@@ -1,0 +1,20 @@
+id: 19caad04-9139-43f2-91b6-a50859076e8d
+type: graphql
+interactions:
+- targetId: 75f5e2e5-ceb1-465c-9762-50c53e830aef
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    372449f7-f3a5-490e-8f08-06d145915cde:
+      x: 1217.8224087865037
+      'y': 470.5
+name: Products
+description: Description for NewGraphql
+children:
+- id: 3cf18046-6a16-4e90-b26f-6aa09126aa6e
+  type: graphql-operation
+- id: 3fb2d119-773b-4189-a15c-207ad364668f
+  type: graphql-operation

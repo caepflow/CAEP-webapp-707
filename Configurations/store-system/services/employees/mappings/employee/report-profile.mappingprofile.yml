@@ -1,0 +1,20 @@
+id: 3bca4632-4709-48ce-91ee-1e534cf4fdc6
+type: mapping-profile
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    3661576f-8f21-4f7a-a97a-d87b420d0f4e:
+      x: 512.5
+      'y': 67.5
+name: ReportProfile
+description: Description for NewMappingProfile
+entity: 5807719e-95cc-4f64-b2fc-e0f8f3dfec1f
+mappings:
+- fields: []
+  annotations: []
+  dto: daa5aede-d8c5-4df9-ae86-1f721d8fb88a
+- fields: []
+  annotations: []
+  dto: daa5aede-d8c5-4df9-ae86-1f721d8fb88a
+  reverse: true

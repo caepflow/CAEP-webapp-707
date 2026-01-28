@@ -1,0 +1,61 @@
+id: fbe86dc5-fb79-420d-b9d3-ae0a333e996b
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    e8d7e1ae-64cb-4cdf-beec-e8470ec4d6ab:
+      x: 137.5
+      'y': 118
+dtoType: entity
+name: Employee
+description: Description for NewDto
+fields:
+- type: string
+  description: name
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: name
+- type: string
+  description: surname
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: surname
+- type: string
+  description: email
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: email
+  validations:
+  - generationMode: server
+    type: email
+    message: Email not valid
+- type: string
+  description: Badge number
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: badgeNumber
+- type: Role
+  description: Role of the employee
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: role
+- type: Adress
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: indirizzi
+  isArray: true
+- type: Report
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: report
+  isOptional: true

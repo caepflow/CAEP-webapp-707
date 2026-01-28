@@ -1,0 +1,22 @@
+id: 2b4a6ef4-0af9-4a46-ab91-bee77a535a0d
+type: dto
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    e8d7e1ae-64cb-4cdf-beec-e8470ec4d6ab:
+      x: 512.5
+      'y': 118
+dtoType: enum
+name: Role
+description: role of the employee
+enumeratorList:
+- description: admin
+  annotations: []
+  name: Admin
+- description: intern
+  annotations: []
+  name: Intern
+- description: collaborator
+  annotations: []
+  name: Collaborator

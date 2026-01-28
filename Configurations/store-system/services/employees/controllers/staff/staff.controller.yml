@@ -1,0 +1,23 @@
+id: b2b926dc-0cd3-44c2-bdf8-29249dc37e3a
+type: controller
+interactions:
+- targetId: e8d7e1ae-64cb-4cdf-beec-e8470ec4d6ab
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    6f60a23c-10f4-4a83-a9f2-c42d247ac0a4:
+      x: 1194.25
+      'y': 125.5
+name: Staff
+description: Staff controller
+children:
+- id: 97955b44-07b8-4ab2-9f29-2a645ab1a5f1
+  type: operation
+- id: e4ccff89-b3a5-40f4-9fbd-1f6bd3521923
+  type: operation
+- id: dbe1efbe-a66f-4d7f-a489-61ad8b9caae8
+  type: operation
+version: 1

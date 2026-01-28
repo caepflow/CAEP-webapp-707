@@ -1,0 +1,14 @@
+id: 9a238b94-13c2-42f5-b8af-13409904096c
+type: models
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4de13705-7f2e-4005-8ecd-a86357d478c0:
+      x: 140.5
+      'y': 1178
+name: ApplicationModels
+description: Description for NewModels
+children:
+- id: f2fbcca1-ac68-4bfb-9dc5-bc269f66c814
+  type: model

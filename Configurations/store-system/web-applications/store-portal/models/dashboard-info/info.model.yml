@@ -1,0 +1,19 @@
+id: 7cf7fd7c-de0d-4175-9d80-0e723c81f0c5
+type: model
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    b0819a90-d964-4f3b-83a3-e2ad86c8791a:
+      x: 325.5367140925419
+      'y': 337.5737792656633
+modelType: entity
+name: Info
+description: Description for NewModel
+fields:
+- name: location
+  type: Location
+  description: Description for location
+  isPublic: true
+  enumerable: true
+  annotations: []

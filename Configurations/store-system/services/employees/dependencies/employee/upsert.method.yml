@@ -1,0 +1,21 @@
+id: 0498c5e5-c2fc-4a7d-85a8-cee902fe887c
+type: method
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    8e6a3609-070c-4a47-8e22-4a12275c82c5:
+      x: 470.34522301170597
+      'y': 594.8052674515786
+mode: async
+name: upsert
+description: Upsert
+parameters:
+- type: Employee
+  description: New Method Parameter
+  name: employee
+  direction: in
+- type: Employee
+  description: New Method Parameter
+  name: result
+  direction: retval

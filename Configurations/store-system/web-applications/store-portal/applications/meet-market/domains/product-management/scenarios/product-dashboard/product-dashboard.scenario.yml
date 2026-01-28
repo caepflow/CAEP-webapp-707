@@ -1,0 +1,29 @@
+id: a50cb906-4625-4934-9d37-d5648b78286c
+type: scenario
+interactions:
+- targetId: 372449f7-f3a5-490e-8f08-06d145915cde
+  type: service
+  level: component
+- targetId: 23a88928-5b50-4fcb-88b6-5d4470228fde
+  type: payload
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4de13705-7f2e-4005-8ecd-a86357d478c0:
+      x: 772.75
+      'y': 674
+name: ProductDashboard
+description: Product dashboard
+children:
+- id: 1e324a7c-174a-4593-95c7-c9ab212bc312
+  type: state
+- id: 3f8e11be-4025-4f59-a2b0-8e507926312b
+  type: state
+- id: a3c183fd-d301-48ad-a0d8-fc3e70e29469
+  type: state
+- id: ac424843-0a62-4ac6-9907-9bd43020ebc3
+  type: state
+payloads:
+- NewPayload

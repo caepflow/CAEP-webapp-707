@@ -1,0 +1,42 @@
+id: 2eaa9a07-9e92-4b0b-8d81-aa92fa7ad05b
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    7a8122d1-cf5f-4df2-a898-e6d364dd84ee:
+      x: 387.7045717910708
+      'y': 279.760901787757
+name: sellProduct
+description: Description for newOperation
+method: http_post
+parameters:
+- type: integer
+  description: New Parameter
+  annotations: []
+  name: itemToSell
+  direction: in
+  binding: fromQuery
+- type: Product
+  description: New Parameter
+  annotations: []
+  name: product
+  direction: in
+- type: uuid
+  description: New Parameter
+  annotations: []
+  name: productId
+  direction: in
+  binding: fromHeader
+- type: IProductService
+  description: New Parameter
+  annotations: []
+  name: service
+  direction: in
+  binding: inject
+- type: ISellManagementHub
+  description: New Parameter
+  annotations: []
+  name: hub
+  direction: in
+  binding: inject

@@ -1,0 +1,48 @@
+id: 6f60a23c-10f4-4a83-a9f2-c42d247ac0a4
+type: service
+interactions:
+- targetId: 0efa9060-e260-48bd-8ded-2e5ff45b6b14
+  type: database
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    69476a97-099d-40a3-9154-4d26ac32dc05:
+      x: 421.5
+      'y': 674
+    4de13705-7f2e-4005-8ecd-a86357d478c0:
+      x: 1053.75
+      'y': 674
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 667.375
+    'y': 377.5
+    width: 1334.75
+    height: 755
+name: Employees
+target:
+  framework: net
+  version: 9
+generationMode: default
+description: Employees management service
+namespace: Ca.ShoppingCenter.Employees
+disableRequiredKeyword: true
+children:
+- id: e8d7e1ae-64cb-4cdf-beec-e8470ec4d6ab
+  type: contracts
+- id: b2b926dc-0cd3-44c2-bdf8-29249dc37e3a
+  type: controller
+- id: 3a4c6421-a171-47f8-9bb1-179c8f136bf6
+  type: data
+- id: 3661576f-8f21-4f7a-a97a-d87b420d0f4e
+  type: mappings
+- id: 4ad4ced1-8860-4795-91e4-87cb66f69fc9
+  type: mappings
+- id: 8e6a3609-070c-4a47-8e22-4a12275c82c5
+  type: dependency
+- id: 51572cd3-db4c-4020-ba5f-a356671ecab9
+  type: contracts
+- id: 82a253c9-17fb-47f6-9ed8-e288b4e847c2
+  type: controller

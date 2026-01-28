@@ -1,0 +1,24 @@
+id: 4fd3a826-b167-4790-8f47-b49e260c6661
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    29a970e0-08c2-4dc4-b1a5-8ea7585e3398:
+      x: 512.5
+      'y': 148
+name: add
+description: Description for newOperation
+method: http_post
+parameters:
+- type: Product
+  description: New Parameter
+  annotations: []
+  name: product
+  direction: inout
+  binding: fromBody
+- type: boolean
+  description: New Parameter
+  annotations: []
+  name: operationResult
+  direction: out

@@ -1,0 +1,11 @@
+id: 961b26b1-8502-4ff0-ad61-8496de7ccece
+name: caep-v6
+title: Caep V6
+type: c4-project
+description: Test project for the caep v6
+children:
+- id: c4349f3f-f85e-485f-8e09-3a9e870c4a43
+  type: person
+- id: 69476a97-099d-40a3-9154-4d26ac32dc05
+  type: software-system
+tenantId: 5f37364f-201e-47ea-2e89-08dd02619fda

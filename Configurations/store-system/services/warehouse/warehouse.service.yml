@@ -1,0 +1,51 @@
+id: 372449f7-f3a5-490e-8f08-06d145915cde
+type: service
+interactions:
+- targetId: d4214bbc-8795-45c4-afbf-2609fef10413
+  type: database
+  level: container
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    69476a97-099d-40a3-9154-4d26ac32dc05:
+      x: 702.5
+      'y': 674
+    4de13705-7f2e-4005-8ecd-a86357d478c0:
+      x: 1053.75
+      'y': 926
+    6f60a23c-10f4-4a83-a9f2-c42d247ac0a4:
+      x: 1979.25
+      'y': 125.5
+- namespace: c4modeler
+  name: boundary
+  value:
+    x: 404.86991370392303
+    'y': 327.44374089669674
+    width: 1446
+    height: 588
+name: Warehouse
+target:
+  framework: net
+  version: 9
+generationMode: split
+description: Warehouse service
+namespace: Ca.ShoppingCenter.Warehouse
+disableRequiredKeyword: true
+children:
+- id: d6d5e21f-cf45-46e8-8838-d3985876fa50
+  type: data
+- id: 75f5e2e5-ceb1-465c-9762-50c53e830aef
+  type: contracts
+- id: 7e85d536-d633-4800-8e33-162e5d35059c
+  type: mappings
+- id: 29a970e0-08c2-4dc4-b1a5-8ea7585e3398
+  type: controller
+- id: 7a8122d1-cf5f-4df2-a898-e6d364dd84ee
+  type: controller
+- id: e73c986f-2893-483e-879c-ddf3e03d854c
+  type: web-socket-hub
+- id: eb2f0952-d67f-447d-97c7-18496c5da1c8
+  type: dependency
+- id: 19caad04-9139-43f2-91b6-a50859076e8d
+  type: graphql

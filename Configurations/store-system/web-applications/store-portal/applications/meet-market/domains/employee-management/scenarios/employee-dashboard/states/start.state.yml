@@ -1,0 +1,15 @@
+id: 4e0e817c-7230-43a7-996b-486017d81097
+type: state
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    53851db1-1011-410c-a7f1-65648e70d52f:
+      x: 87.5
+      'y': 20
+name: start
+description: start state
+start: true
+transitions:
+- target: 1e12f368-d7bb-4363-ad73-4fd2433a92f1
+  name: dashboard

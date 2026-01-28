@@ -1,0 +1,22 @@
+id: 25b21b2c-4cd0-4bdb-bb91-17cf7f891fa1
+type: mapping-profile
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    7e85d536-d633-4800-8e33-162e5d35059c:
+      x: 496.57385976855
+      'y': 311.4991490810075
+name: Product
+description: Description for NewMappingProfile
+entity: 81a0007c-38d5-4b4d-bb15-4c5352573965
+mappings:
+- fields:
+  - source: isInStock
+    transform: opt => opt.MapFrom(dest => dest.Quantity > 0)
+  annotations: []
+  dto: b6f1bdce-f0e2-480f-80f6-5b1bc10d267f
+- fields: []
+  annotations: []
+  dto: b6f1bdce-f0e2-480f-80f6-5b1bc10d267f
+  reverse: true

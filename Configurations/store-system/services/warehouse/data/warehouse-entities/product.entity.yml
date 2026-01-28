@@ -1,0 +1,44 @@
+id: 81a0007c-38d5-4b4d-bb15-4c5352573965
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    d6d5e21f-cf45-46e8-8838-d3985876fa50:
+      x: 137.5
+      'y': 106
+entityType: domain
+name: Product
+description: Product
+useRepository: true
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: name
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: description
+- type: integer
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: quantity
+- type: Category
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: category
+- type: decimal
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: price

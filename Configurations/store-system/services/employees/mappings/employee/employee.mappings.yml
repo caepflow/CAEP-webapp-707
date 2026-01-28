@@ -1,0 +1,26 @@
+id: 3661576f-8f21-4f7a-a97a-d87b420d0f4e
+type: mappings
+interactions:
+- targetId: e8d7e1ae-64cb-4cdf-beec-e8470ec4d6ab
+  type: contracts
+  level: component
+- targetId: 3a4c6421-a171-47f8-9bb1-179c8f136bf6
+  type: data
+  level: component
+- targetId: 51572cd3-db4c-4020-ba5f-a356671ecab9
+  type: contracts
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    6f60a23c-10f4-4a83-a9f2-c42d247ac0a4:
+      x: 632.25
+      'y': 125.5
+name: Employee
+description: Employee mapping
+children:
+- id: 5da7dadb-b837-4a5a-bc71-8f8fdb638d49
+  type: mapping-profile
+- id: 3bca4632-4709-48ce-91ee-1e534cf4fdc6
+  type: mapping-profile

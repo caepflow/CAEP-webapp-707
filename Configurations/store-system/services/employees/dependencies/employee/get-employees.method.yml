@@ -1,0 +1,18 @@
+id: 499d0a9e-1254-4d81-9654-fc54cd1a3e1c
+type: method
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    8e6a3609-070c-4a47-8e22-4a12275c82c5:
+      x: 432.6595511062928
+      'y': 302.8343306539201
+mode: async
+name: getEmployees
+description: Description for NewMethod
+parameters:
+- type: Employee
+  description: New Method Parameter
+  name: employees
+  direction: retval
+  isArray: true

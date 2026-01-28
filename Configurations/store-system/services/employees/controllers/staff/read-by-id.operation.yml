@@ -1,0 +1,23 @@
+id: dbe1efbe-a66f-4d7f-a489-61ad8b9caae8
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    b2b926dc-0cd3-44c2-bdf8-29249dc37e3a:
+      x: 887.5
+      'y': 136
+name: readById
+description: Description for newOperation
+method: http_get
+parameters:
+- type: uuid
+  description: New Parameter
+  annotations: []
+  name: id
+  direction: in
+- type: Employee
+  description: New Parameter
+  annotations: []
+  name: result
+  direction: out

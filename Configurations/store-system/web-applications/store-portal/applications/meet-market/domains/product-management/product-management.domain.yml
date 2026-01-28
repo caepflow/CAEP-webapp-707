@@ -1,0 +1,15 @@
+id: 8d10d757-c4d9-4b28-adfc-bfb9b55d93a2
+type: domain
+interactions:
+- targetId: a50cb906-4625-4934-9d37-d5648b78286c
+  type: scenario
+  level: component
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    4de13705-7f2e-4005-8ecd-a86357d478c0:
+      x: 772.75
+      'y': 422
+name: ProductManagement
+description: ProductManagement

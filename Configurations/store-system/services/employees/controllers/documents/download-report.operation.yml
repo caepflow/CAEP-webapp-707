@@ -1,0 +1,29 @@
+id: 1e77e2ac-ba95-4e0e-8b1b-5667bb365437
+type: operation
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    82a253c9-17fb-47f6-9ed8-e288b4e847c2:
+      x: 125.67548608145158
+      'y': 337.6748157601977
+name: downloadReport
+description: Description for newOperation
+method: http_get
+parameters:
+- type: uuid
+  description: New Parameter
+  annotations: []
+  name: reportId
+  direction: in
+- type: file
+  description: New Parameter
+  annotations: []
+  name: report
+  direction: out
+- type: IReportRepository
+  description: New Parameter
+  annotations: []
+  name: repo
+  direction: in
+  binding: inject

@@ -1,0 +1,81 @@
+id: 8c7e04b1-55f6-4211-a4d6-4098c791e2d9
+type: entity
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    3a4c6421-a171-47f8-9bb1-179c8f136bf6:
+      x: 306.25
+      'y': 129.5
+entityType: domain
+name: Employee
+description: Employee entity
+useRepository: true
+fields:
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: name
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: surname
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: email
+- type: string
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: badgeNumber
+- type: Role
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: role
+- type: Address
+  description: Addresses
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: addresses
+  isArray: true
+- type: Report
+  description: New Field
+  isPublic: true
+  enumerable: true
+  annotations: []
+  name: report
+  isOptional: true
+associations:
+- target:
+    entity: 2d279855-954c-4e28-94a6-f8acf6cf566c
+    deleteBehavior: cascade
+    foreignKey: EmployeeId
+    navigation: Employee
+  type: aggregate
+  multiplicity: one-to-many
+  navigation: Addresses
+- target:
+    entity: 572ca6a1-55ff-2e6a-f267-7d4e73515e7c
+    deleteBehavior: cascade
+  type: associate
+  multiplicity: one-to-one
+  navigation: report
+- target:
+    entity: 5807719e-95cc-4f64-b2fc-e0f8f3dfec1f
+    navigation: employee
+    foreignKey: employeeId
+    deleteBehavior: cascade
+  type: associate
+  multiplicity: one-to-one
+  navigation: report

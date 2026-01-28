@@ -1,0 +1,32 @@
+id: f2fbcca1-ac68-4bfb-9dc5-bc269f66c814
+type: model
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    9a238b94-13c2-42f5-b8af-13409904096c:
+      x: 461.1866125543149
+      'y': 396.0139683959884
+modelType: entity
+name: Location
+description: Description for NewModel
+enableSchemaGeneration: true
+fields:
+- name: orarioApertura
+  type: datetime
+  description: Description for orarioApertura
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: orarioChiusura
+  type: datetime
+  description: Description for orarioChiusura
+  isPublic: true
+  enumerable: true
+  annotations: []
+- name: via
+  type: string
+  description: Description for via
+  isPublic: true
+  enumerable: true
+  annotations: []
